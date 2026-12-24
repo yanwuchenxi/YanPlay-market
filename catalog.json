@@ -303,7 +303,7 @@
     {
       "id": "zhuiju",
       "name": "追剧",
-      "kind": "extension",
+      "kind": "plugin",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "icon": "",
       "versions": [
@@ -342,7 +342,7 @@
     {
       "id": "demo",
       "name": "计算器 Demo",
-      "kind": "extension",
+      "kind": "plugin",
       "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
       "icon": "",
       "versions": [
@@ -381,7 +381,7 @@
     {
       "id": "nodeprojects",
       "name": "Node.js 项目管理器",
-      "kind": "extension",
+      "kind": "plugin",
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "icon": "",
       "versions": [

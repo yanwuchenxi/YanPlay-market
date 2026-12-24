@@ -1,4 +1,5 @@
 {
+  "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
   "updatedAt": "2026-12-24T16:28:27Z",

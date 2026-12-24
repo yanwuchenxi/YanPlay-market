@@ -1,0 +1,420 @@
+{
+  "name": "YanPlay 官方市场（开发验证）",
+  "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
+  "updatedAt": "2026-12-24T16:28:27Z",
+  "mirrors": [],
+  "entries": [
+    {
+      "id": "host",
+      "name": "YanPlay 本体",
+      "kind": "host",
+      "description": "YanPlay 手机端本体（开发密钥验证包）",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "all",
+          "url": "./packages/host/1.0.0/all/YanPlay-mobile-universal-v1.0.0.apk",
+          "size": 16754955,
+          "sha256": "d578e626f692eeb906d93e31f5a6b7f2538f9548a44696fd759ef6c2ee7540d4",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "versionCode": 1006000,
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "界面 UI",
+      "kind": "plugin",
+      "description": "YanPlay 主界面",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.0.0/arm64-v8a/ui-arm64-v8a-v1.0.0.koreplugin",
+          "size": 5378270,
+          "sha256": "b6c12726c3bd9c87987da5a4262c33b8815eb7821bbe885b938b37a3553c841b",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.0.0/armeabi-v7a/ui-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 5377954,
+          "sha256": "95053f8d416df7a3271c41bec4e4559b0de736cc92d7691e272eefbba091f996",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java/JAR 运行时",
+      "kind": "plugin",
+      "description": "Java 爬虫源运行时",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/java/1.0.0/arm64-v8a/java-arm64-v8a-v1.0.0.koreplugin",
+          "size": 15363,
+          "sha256": "6d276e44cf907110b2d87b5fe2c77f7cb0038122aa413d3bdf48ebb9e008794b",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/java/1.0.0/armeabi-v7a/java-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 15364,
+          "sha256": "b35f72d9de00e7acf19f26cbb27fec78c2d5ac59a6cdce7cf5a101c64651fc59",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "description": "Python 爬虫源运行时（Chaquopy 3.10）",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/python/1.0.0/arm64-v8a/python-arm64-v8a-v1.0.0.koreplugin",
+          "size": 12948411,
+          "sha256": "8b4ca093f3fa92ef216c74b26f7f0a905a53211f76e5c3557de91c5f946556f1",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/python/1.0.0/armeabi-v7a/python-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 12298272,
+          "sha256": "23fa2b7bd8ed84661cb486862399238c8c0e42539d484efc9ef60b4b88211078",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "description": "Node.js 爬虫源运行时",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/node/1.0.0/arm64-v8a/node-arm64-v8a-v1.0.0.koreplugin",
+          "size": 37244669,
+          "sha256": "ab5d7389a7f57c709efc293665d3db1982c5e381bd94be6e8d349f4b0980b535",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/node/1.0.0/armeabi-v7a/node-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 36271657,
+          "sha256": "8567f80da8b6b9c60f8a133eb6585e5617997e81c9a6cc060cc7d7e264021db7",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "description": "QuickJS 爬虫源运行时",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/quickjs/1.0.0/arm64-v8a/quickjs-arm64-v8a-v1.0.0.koreplugin",
+          "size": 928757,
+          "sha256": "f5bdcd25c22d5dafa6a06ace88871b38ef87eabae76ee8ed7b86103decdc414c",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/quickjs/1.0.0/armeabi-v7a/quickjs-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 879960,
+          "sha256": "e14e71fc4da7542be68c08721d9397006fd3a449a57864e4b66a62daea66372e",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "media3",
+      "name": "Media3 播放器",
+      "kind": "plugin",
+      "description": "ExoPlayer/Media3 播放内核",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/media3/1.0.0/arm64-v8a/media3-arm64-v8a-v1.0.0.koreplugin",
+          "size": 14088777,
+          "sha256": "07965aada166b501228405bdf461ffefb71da5c563d942dec0f1edb2cffca1a7",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/media3/1.0.0/armeabi-v7a/media3-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 13462838,
+          "sha256": "743c95cc68d61c9460ce8ecc356fdedd35f545aa39c9b493c8eeded1f8fa26c5",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "ijk",
+      "name": "IJK 播放器",
+      "kind": "plugin",
+      "description": "IJK 播放内核",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/ijk/1.0.0/arm64-v8a/ijk-arm64-v8a-v1.0.0.koreplugin",
+          "size": 6252303,
+          "sha256": "75590dd99f5b4f88be0541c4a4761756e24359f994657c3a39a23c61348f1aa2",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ijk/1.0.0/armeabi-v7a/ijk-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 5843789,
+          "sha256": "6834b0535a65e2b95e33c9f2009ce4c1772278e28c9f79f0f1c85c5310f93183",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "extension",
+      "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/zhuiju/1.0.0/arm64-v8a/zhuiju-arm64-v8a-v1.0.0.koreplugin",
+          "size": 525650,
+          "sha256": "efa5d231bc259ac33f622842f026bdb025d58d427573e976eb51b97545eb446a",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/zhuiju/1.0.0/armeabi-v7a/zhuiju-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 525653,
+          "sha256": "5cb725ff51277b0bf26fadf877bb63c1822c769aea6e63f20f8cae5c8af7cfc9",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "extension",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/demo/1.0.0/arm64-v8a/demo-arm64-v8a-v1.0.0.koreplugin",
+          "size": 65872,
+          "sha256": "aa05b65b19f3e85dae1709a22a30522489f683db3bbfea5feae31b1c1a78f574",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/demo/1.0.0/armeabi-v7a/demo-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 65870,
+          "sha256": "5a44dbf9dc1ca4e0db7af68c115fb34c04aba1d639f2bbe9b956a9e0e6a67e73",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    },
+    {
+      "id": "nodeprojects",
+      "name": "Node.js 项目管理器",
+      "kind": "extension",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/nodeprojects/1.0.0/arm64-v8a/nodeprojects-arm64-v8a-v1.0.0.koreplugin",
+          "size": 227092,
+          "sha256": "d9be77bfb9e449ef9a0e1f1a5aa8b464a6090c8b864b6984517fa7c5ccde44dd",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/nodeprojects/1.0.0/armeabi-v7a/nodeprojects-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 227091,
+          "sha256": "45b4447c8eafd4059c209005d381e6e1abc414eb592d0950d3fdd2dbf6e68017",
+          "notes": "首发验证包，开发密钥签名",
+          "publishedAt": "2026-12-24T16:28:27Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-25T15:14:19Z",
+  "updatedAt": "2026-12-25T23:02:56Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "all",
+          "url": "./packages/host/1.1.5/all/YanPlay-mobile-universal-v1.1.5.apk",
+          "size": 16767243,
+          "sha256": "10d1c5a7567f9164dc96c88d04df2e094c738d2c4674c35b0a291ca1e5201ad4",
+          "notes": "1.1.5：胶囊玻璃分层采样、mpv无扩展名分片放行、本地配置不走缓存、长按站点重读源文件、MPV设置分组（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
         {
           "version": "1.1.3",
           "abi": "all",
@@ -86,6 +95,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.1.5/armeabi-v7a/ui-armeabi-v7a-v1.1.5.koreplugin",
+          "size": 5349034,
+          "sha256": "ce58071d9eed631e0b780f19957f54c08a142adf01f8c03cd03167f2d6b2ad55",
+          "notes": "1.1.5：胶囊真折射、顶栏分类完全固定、clan地址解码、海报标题不断行、长按站点刷新、MPV设置（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.1.5/arm64-v8a/ui-arm64-v8a-v1.1.5.koreplugin",
+          "size": 5349350,
+          "sha256": "75b556388fccb2fb39ba7fbc6eb6356773aedee46762e657763e32cb1345c6df",
+          "notes": "1.1.5：胶囊真折射、顶栏分类完全固定、clan地址解码、海报标题不断行、长按站点刷新、MPV设置（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
         {
           "version": "1.1.3",
           "abi": "armeabi-v7a",
@@ -234,6 +261,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "url": "./packages/java/1.1.1/armeabi-v7a/java-armeabi-v7a-v1.1.1.koreplugin",
+          "size": 15430,
+          "sha256": "7cdbd42d8f4728f64af85cf387b6c1620b4651087213582d3af1bf9afde2c1a7",
+          "notes": "1.1.1：长按刷新实例重init（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.1",
+          "abi": "arm64-v8a",
+          "url": "./packages/java/1.1.1/arm64-v8a/java-arm64-v8a-v1.1.1.koreplugin",
+          "size": 15431,
+          "sha256": "d72d62a1ae07975a132c5f097f654499df1118f6e72061a438f35bca0d567358",
+          "notes": "1.1.1：长按刷新实例重init（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
           "version": "1.1.0",
           "abi": "armeabi-v7a",
           "url": "./packages/java/1.1.0/armeabi-v7a/java-armeabi-v7a-v1.1.0.koreplugin",
@@ -302,6 +347,24 @@
       "description": "Python 爬虫源运行时（Chaquopy 3.10）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "url": "./packages/python/1.1.2/armeabi-v7a/python-armeabi-v7a-v1.1.2.koreplugin",
+          "size": 13660940,
+          "sha256": "266e447508332ad940611ef9cf1c14db0267e1a17a86711f90187129d1bbfc72",
+          "notes": "1.1.2：长按刷新失效实例重读源文件（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.2",
+          "abi": "arm64-v8a",
+          "url": "./packages/python/1.1.2/arm64-v8a/python-arm64-v8a-v1.1.2.koreplugin",
+          "size": 14291451,
+          "sha256": "1cc981dbdf1bfcb62c17dea56806c6a615e02391cc1a0fad6adfbec0beb5cbb8",
+          "notes": "1.1.2：长按刷新失效实例重读源文件（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
         {
           "version": "1.1.1",
           "abi": "armeabi-v7a",
@@ -470,6 +533,24 @@
       "description": "QuickJS 爬虫源运行时",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "url": "./packages/quickjs/1.1.1/armeabi-v7a/quickjs-armeabi-v7a-v1.1.1.koreplugin",
+          "size": 880025,
+          "sha256": "5cdb39d0de4f7c343bac81b8ade523ac5514da42975f6d27a451d1b7190ffd33",
+          "notes": "1.1.1：长按刷新失效实例重读源文件（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.1",
+          "abi": "arm64-v8a",
+          "url": "./packages/quickjs/1.1.1/arm64-v8a/quickjs-arm64-v8a-v1.1.1.koreplugin",
+          "size": 928822,
+          "sha256": "bbbaaf6070c340ddcf0ea16c6e7368141a4271fc5c6f5cda4e3ed9d38f2707d3",
+          "notes": "1.1.1：长按刷新失效实例重读源文件（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
         {
           "version": "1.1.0",
           "abi": "armeabi-v7a",
@@ -678,6 +759,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "./packages/mpv/1.0.2/armeabi-v7a/mpv-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 12486779,
+          "sha256": "90ae084bdf0a47a111851764debee07d91b4bdf1ac7c38dfbe58a3f5291d6323",
+          "notes": "1.0.2：无扩展名分片放行（18AV）、MPV设置项生效：硬解/渲染器/缩放/去色带/插值/缓存（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "./packages/mpv/1.0.2/arm64-v8a/mpv-arm64-v8a-v1.0.2.koreplugin",
+          "size": 12946276,
+          "sha256": "09b088357ba973128d20c53fbcbbebdecdb278a44343b7e2788f15c3904eeea6",
+          "notes": "1.0.2：无扩展名分片放行（18AV）、MPV设置项生效：硬解/渲染器/缩放/去色带/插值/缓存（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
           "url": "./packages/mpv/1.0.1/armeabi-v7a/mpv-armeabi-v7a-v1.0.1.koreplugin",
@@ -746,6 +845,24 @@
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "url": "./packages/zhuiju/1.1.2/armeabi-v7a/zhuiju-armeabi-v7a-v1.1.2.koreplugin",
+          "size": 525699,
+          "sha256": "27ffbd5eaae4278ca04110862ef1c9a5c2b2f2cb9a9b189841732d46403812bd",
+          "notes": "1.1.2：随本体1.1.5更新（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.2",
+          "abi": "arm64-v8a",
+          "url": "./packages/zhuiju/1.1.2/arm64-v8a/zhuiju-arm64-v8a-v1.1.2.koreplugin",
+          "size": 525698,
+          "sha256": "55f0366ddd747237b1f665bb2faafb761dcfa1c55ff7001b9f9ef6529517d74e",
+          "notes": "1.1.2：随本体1.1.5更新（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
         {
           "version": "1.1.1",
           "abi": "armeabi-v7a",
@@ -846,6 +963,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "url": "./packages/demo/1.1.1/armeabi-v7a/demo-armeabi-v7a-v1.1.1.koreplugin",
+          "size": 65872,
+          "sha256": "ebbe180c0a0c0c26df7fddf504ad4c7ac386724a1ea3674dc87057d61aebf169",
+          "notes": "1.1.1：随本体1.1.5更新（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.1",
+          "abi": "arm64-v8a",
+          "url": "./packages/demo/1.1.1/arm64-v8a/demo-arm64-v8a-v1.1.1.koreplugin",
+          "size": 65875,
+          "sha256": "56b4ab395047bfa25b644e48d243656c5684a7fad1885c1322299a8260ed5a0e",
+          "notes": "1.1.1：随本体1.1.5更新（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
           "version": "1.1.0",
           "abi": "armeabi-v7a",
           "url": "./packages/demo/1.1.0/armeabi-v7a/demo-armeabi-v7a-v1.1.0.koreplugin",
@@ -914,6 +1049,24 @@
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "url": "./packages/nodeprojects/1.1.1/armeabi-v7a/nodeprojects-armeabi-v7a-v1.1.1.koreplugin",
+          "size": 227082,
+          "sha256": "00c38a52bc20112dc9330760629b64a1654dbeaace9230928ed1b59f1849debd",
+          "notes": "1.1.1：随本体1.1.5更新（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
+        {
+          "version": "1.1.1",
+          "abi": "arm64-v8a",
+          "url": "./packages/nodeprojects/1.1.1/arm64-v8a/nodeprojects-arm64-v8a-v1.1.1.koreplugin",
+          "size": 227084,
+          "sha256": "3f82543511454e528f2b2dc06aa83c4f79d0225376854d3218c6800d4606b372",
+          "notes": "1.1.1：随本体1.1.5更新（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:02:56Z"
+        },
         {
           "version": "1.1.0",
           "abi": "armeabi-v7a",

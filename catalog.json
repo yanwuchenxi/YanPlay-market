@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-25T23:02:56Z",
+  "updatedAt": "2026-12-25T23:57:48Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.6",
+          "abi": "all",
+          "url": "./packages/host/1.1.6/all/YanPlay-mobile-universal-v1.1.6.apk",
+          "size": 16767243,
+          "sha256": "c054912f1f8351e2d125ae56ff0a4fc4c1e5900dd813f92254160963f8343e22",
+          "notes": "1.1.6：海报别名pic/poster/cover/image补齐（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:57:48Z"
+        },
         {
           "version": "1.1.5",
           "abi": "all",
@@ -95,6 +104,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.6",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.1.6/armeabi-v7a/ui-armeabi-v7a-v1.1.6.koreplugin",
+          "size": 5349748,
+          "sha256": "b243a1a5ab5ff8f44e90b585aab64f92a33223273ec061ab6fcf16e6fc961b02",
+          "notes": "1.1.6：海报地址统一规范化，本地/相对/clan/9978/防盗链头（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:57:48Z"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.1.6/arm64-v8a/ui-arm64-v8a-v1.1.6.koreplugin",
+          "size": 5350060,
+          "sha256": "0dad42cb35c1298036cd8cd813bf4ebfe14f4a879bad1d439857b4ed41deacaf",
+          "notes": "1.1.6：海报地址统一规范化，本地/相对/clan/9978/防盗链头（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:57:48Z"
+        },
         {
           "version": "1.1.5",
           "abi": "armeabi-v7a",
@@ -347,6 +374,24 @@
       "description": "Python 爬虫源运行时（Chaquopy 3.10）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.3",
+          "abi": "armeabi-v7a",
+          "url": "./packages/python/1.1.3/armeabi-v7a/python-armeabi-v7a-v1.1.3.koreplugin",
+          "size": 13664239,
+          "sha256": "48d7fc727e879a74f87ec0b69e00c1c55b6e17018954527cb927193c5df18549",
+          "notes": "1.1.3：db海报修复，本地/网络图、文件夹首图（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:57:48Z"
+        },
+        {
+          "version": "1.1.3",
+          "abi": "arm64-v8a",
+          "url": "./packages/python/1.1.3/arm64-v8a/python-arm64-v8a-v1.1.3.koreplugin",
+          "size": 14294749,
+          "sha256": "97e9b7ffbc071c7dda5d9d7096885d4e99265421aa8abba2ad2687416de2038f",
+          "notes": "1.1.3：db海报修复，本地/网络图、文件夹首图（开发密钥签名）",
+          "publishedAt": "2026-12-25T23:57:48Z"
+        },
         {
           "version": "1.1.2",
           "abi": "armeabi-v7a",

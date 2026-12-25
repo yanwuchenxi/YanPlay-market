@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-25T06:38:26Z",
+  "updatedAt": "2026-12-25T15:14:19Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,19 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.3",
+          "abi": "all",
+          "url": "./packages/host/1.1.3/all/YanPlay-mobile-universal-v1.1.3.apk",
+          "size": 16763147,
+          "sha256": "6ceb5588f12b2d54da63398c5d980a01517570f4bc6ef9971df58e9a594f9ff1",
+          "notes": "1.1.3：海报2:3、DIY顶栏真固定、胶囊真液态玻璃、mpv预加载修复（开发密钥签名）",
+          "publishedAt": "2026-12-25T15:14:19Z",
+          "versionCode": 1006001,
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
         {
           "version": "1.1.2",
           "abi": "all",
@@ -73,6 +86,30 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.3",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.1.3/armeabi-v7a/ui-armeabi-v7a-v1.1.3.koreplugin",
+          "size": 5338307,
+          "sha256": "af8fd9cd7674bb24840fc7f577d461bfcd4a5467e5c3d7a7e4717e79cabf38e2",
+          "notes": "1.1.3：海报2:3、DIY顶栏真固定、胶囊真液态玻璃（开发密钥签名）",
+          "publishedAt": "2026-12-25T15:14:19Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.1.3",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.1.3/arm64-v8a/ui-arm64-v8a-v1.1.3.koreplugin",
+          "size": 5338619,
+          "sha256": "2f94e3b4598acf1ebfbd8704b8813cb3db971368873dd44088fc4fd6b36d58be",
+          "notes": "1.1.3：海报2:3、DIY顶栏真固定、胶囊真液态玻璃（开发密钥签名）",
+          "publishedAt": "2026-12-25T15:14:19Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
         {
           "version": "1.1.2",
           "abi": "arm64-v8a",
@@ -640,6 +677,36 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.1",
+          "abi": "armeabi-v7a",
+          "url": "./packages/mpv/1.0.1/armeabi-v7a/mpv-armeabi-v7a-v1.0.1.koreplugin",
+          "size": 12484618,
+          "sha256": "e77c735ac0d0c9bac67dfffa46f4031acaf946da72fe08ff53934882925dd4d2",
+          "notes": "1.0.1：mpv native库预加载修复，切换不再闪退（开发密钥签名）",
+          "publishedAt": "2026-12-25T15:14:19Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
+        },
+        {
+          "version": "1.0.1",
+          "abi": "arm64-v8a",
+          "url": "./packages/mpv/1.0.1/arm64-v8a/mpv-arm64-v8a-v1.0.1.koreplugin",
+          "size": 12944109,
+          "sha256": "8bcb8e87925d7e3335bb80087243318295771d797f4fc55e94ed2ed566e89ca9",
+          "notes": "1.0.1：mpv native库预加载修复，切换不再闪退（开发密钥签名）",
+          "publishedAt": "2026-12-25T15:14:19Z",
+          "minSdk": 26,
+          "minHostVersion": null,
+          "maxHostVersion": null,
+          "minHostApi": null,
+          "maxHostApi": null,
+          "guardSha256": "c11f8b4300f92358b50cddbb7653e7f307c6284f71af76e1d0969106f0dee35e"
+        },
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",

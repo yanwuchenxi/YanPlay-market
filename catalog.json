@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-25T01:05:55Z",
+  "updatedAt": "2026-12-25T06:38:26Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,19 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.2",
+          "abi": "all",
+          "url": "./packages/host/1.1.2/all/YanPlay-mobile-universal-v1.1.2.apk",
+          "size": 16763147,
+          "sha256": "079dc8a27446550c21a9b6693668e5d8ae5ae2fc70d445c7be9f589c72a693d5",
+          "notes": "1.1.2：液态玻璃修复（页面不透明画布、移除状态栏遮罩、顶栏/分类行真液态玻璃+悬浮固定）（开发密钥签名）",
+          "publishedAt": "2026-12-25T06:38:26Z",
+          "versionCode": 1006001,
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
         {
           "version": "1.1.1",
           "abi": "all",
@@ -60,6 +73,30 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.2",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.1.2/arm64-v8a/ui-arm64-v8a-v1.1.2.koreplugin",
+          "size": 5337682,
+          "sha256": "b74b26fd3a7323207ebbcb8f833598566912a1a72c02f5ea55f75b5e33278f29",
+          "notes": "1.1.2：液态玻璃修复（页面不透明画布、移除状态栏遮罩、顶栏/分类行真液态玻璃+悬浮固定）（开发密钥签名）",
+          "publishedAt": "2026-12-25T06:38:26Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.1.2/armeabi-v7a/ui-armeabi-v7a-v1.1.2.koreplugin",
+          "size": 5337357,
+          "sha256": "4e898bc05597c6a212eaa5f3f5ea3cb914faed74e0199b423f1b1123322f58d0",
+          "notes": "1.1.2：液态玻璃修复（页面不透明画布、移除状态栏遮罩、顶栏/分类行真液态玻璃+悬浮固定）（开发密钥签名）",
+          "publishedAt": "2026-12-25T06:38:26Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
         {
           "version": "1.1.1",
           "abi": "armeabi-v7a",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-25T23:57:48Z",
+  "updatedAt": "2026-12-26T00:47:13Z",
   "mirrors": [],
   "entries": [
     {
@@ -803,6 +803,24 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.3",
+          "abi": "arm64-v8a",
+          "url": "./packages/mpv/1.0.3/arm64-v8a/mpv-arm64-v8a-v1.0.3.koreplugin",
+          "size": 12946608,
+          "sha256": "53719442a56867fcf51d2ab4b3171a256253b99c3fb75d3812ecc16a32744448",
+          "notes": "1.0.3：中转/query形态HLS识别强制（18AV-中转）、Referer去重（开发密钥签名）",
+          "publishedAt": "2026-12-26T00:47:13Z"
+        },
+        {
+          "version": "1.0.3",
+          "abi": "armeabi-v7a",
+          "url": "./packages/mpv/1.0.3/armeabi-v7a/mpv-armeabi-v7a-v1.0.3.koreplugin",
+          "size": 12487113,
+          "sha256": "3ab1c59599b90a57d6f9c9aac40c80a4f7d5c87d51fdb8c8926492f83308ac38",
+          "notes": "1.0.3：中转/query形态HLS识别强制（18AV-中转）、Referer去重（开发密钥签名）",
+          "publishedAt": "2026-12-26T00:47:13Z"
+        },
         {
           "version": "1.0.2",
           "abi": "armeabi-v7a",

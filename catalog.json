@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-26T03:54:33Z",
+  "updatedAt": "2026-12-26T12:42:44Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.10",
+          "abi": "arm64-v8a",
+          "size": 15230896,
+          "sha256": "38cf72c52db54286f487fc1f030aada7c18e55d2247cd473319a152c0013eab3",
+          "url": "./packages/host/1.1.10/arm64-v8a/YanPlay-mobile-universal-v1.1.10.apk",
+          "publishedAt": "2026-12-26T12:42:44Z",
+          "notes": "py action bridge fix"
+        },
         {
           "version": "1.1.9",
           "abi": "arm64-v8a",
@@ -130,6 +139,15 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.10",
+          "abi": "arm64-v8a",
+          "size": 5350565,
+          "sha256": "3dad17dc9b84976b3b1ab57ab626d573b3c463e0309b769ceaa1807edcd91bd8",
+          "url": "./packages/ui/1.1.10/arm64-v8a/ui-arm64-v8a-v1.1.10.koreplugin",
+          "publishedAt": "2026-12-26T12:42:44Z",
+          "notes": "py action bridge fix"
+        },
         {
           "version": "1.1.9",
           "abi": "arm64-v8a",
@@ -435,6 +453,15 @@
       "description": "Python 爬虫源运行时（Chaquopy 3.10）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 14295187,
+          "sha256": "3914b494d40b509a1d4f0a3e1ba19edbb4ea0e7212b44d09db2cb97b5daf56af",
+          "url": "./packages/python/1.1.5/arm64-v8a/python-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-26T12:42:44Z",
+          "notes": "py action bridge fix"
+        },
         {
           "version": "1.1.3",
           "abi": "armeabi-v7a",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-27T11:29:20Z",
+  "updatedAt": "2026-12-27T12:48:31Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,14 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.21",
+          "abi": "arm64-v8a",
+          "size": 15247280,
+          "sha256": "29998d43860155517e735a2bbf5054c261c0163d8ad4bb7c049149308a676dd8",
+          "url": "./packages/host/1.1.21/arm64-v8a/YanPlay-mobile-universal-v1.1.21.apk",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
         {
           "version": "1.1.20",
           "abi": "arm64-v8a",
@@ -219,6 +227,14 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.20",
+          "abi": "arm64-v8a",
+          "size": 5456716,
+          "sha256": "f4b2b73349c486894e29d59ef3a36af0e7c8dad0b52bbdd5b0f2fe8f8aaac56a",
+          "url": "./packages/ui/1.1.20/arm64-v8a/ui-arm64-v8a-v1.1.20.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
         {
           "version": "1.1.19",
           "abi": "arm64-v8a",
@@ -518,6 +534,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 15431,
+          "sha256": "e8829cf6a7a660d3b700cc477a1eba93a8373ab9cdf0e41139e67037d0bd0bb4",
+          "url": "./packages/java/1.1.5/arm64-v8a/java-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.1.3",
           "abi": "arm64-v8a",
           "size": 15432,
@@ -621,6 +645,14 @@
       "description": "Python 爬虫源运行时（Chaquopy 3.10）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.8",
+          "abi": "arm64-v8a",
+          "size": 14295186,
+          "sha256": "9842e91daaad0e58cfa6ed1d8cf85193a3ec9b4408b2f66afee4c280582d3240",
+          "url": "./packages/python/1.1.8/arm64-v8a/python-arm64-v8a-v1.1.8.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
         {
           "version": "1.1.7",
           "abi": "arm64-v8a",
@@ -783,6 +815,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 37244674,
+          "sha256": "5317c74d607aced44132e92f71fbb0a0b605af8247226101f2dfff1fc7a83131",
+          "url": "./packages/node/1.1.5/arm64-v8a/node-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.1.3",
           "abi": "arm64-v8a",
           "size": 37244675,
@@ -877,6 +917,14 @@
       "description": "QuickJS 爬虫源运行时",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 928824,
+          "sha256": "66f1f47ffe8c45d553c8b662057bea9bfba05330a499e1da9dc6ec2d75dfb163",
+          "url": "./packages/quickjs/1.1.5/arm64-v8a/quickjs-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
         {
           "version": "1.1.3",
           "abi": "arm64-v8a",
@@ -982,6 +1030,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.3",
+          "abi": "arm64-v8a",
+          "size": 14088777,
+          "sha256": "476492aa9c5795a80ac1b6713b18bf72228aa0d44e8c41fc231a6071c49048a5",
+          "url": "./packages/media3/1.1.3/arm64-v8a/media3-arm64-v8a-v1.1.3.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.1.2",
           "abi": "arm64-v8a",
           "size": 14088777,
@@ -1068,6 +1124,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.3",
+          "abi": "arm64-v8a",
+          "size": 6252303,
+          "sha256": "ff35bbbaa690e4d103faff0b639d23ec00f397c5ab44484530a6406fd6c43021",
+          "url": "./packages/ijk/1.1.3/arm64-v8a/ijk-arm64-v8a-v1.1.3.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.1.2",
           "abi": "arm64-v8a",
           "size": 6252303,
@@ -1153,6 +1217,14 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.10",
+          "abi": "arm64-v8a",
+          "size": 12950966,
+          "sha256": "83e772a0a8796eeb8971b0f4dac9cc4bf38b00b3de07c0279f1d5e00dc083dea",
+          "url": "./packages/mpv/1.0.10/arm64-v8a/mpv-arm64-v8a-v1.0.10.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
         {
           "version": "1.0.9",
           "abi": "arm64-v8a",
@@ -1312,6 +1384,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 525699,
+          "sha256": "e390784f5f8449426b7089c5a17e60bdf8cbca0e29350f5fb19b7cb5f743af4d",
+          "url": "./packages/zhuiju/1.1.6/arm64-v8a/zhuiju-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.1.5",
           "abi": "arm64-v8a",
           "size": 525697,
@@ -1446,6 +1526,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 65877,
+          "sha256": "c9a916d0803bf61563ec6d86d024ed957bc113fdb8b7bbfda761a2e16e09cb12",
+          "url": "./packages/demo/1.1.5/arm64-v8a/demo-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.1.3",
           "abi": "arm64-v8a",
           "size": 65877,
@@ -1549,6 +1637,14 @@
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 227085,
+          "sha256": "210dbf16fec46630c4bbd8faf798692b0e24e7c5bff55ffbb3cb1c9933d67151",
+          "url": "./packages/nodeprojects/1.1.5/arm64-v8a/nodeprojects-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
         {
           "version": "1.1.3",
           "abi": "arm64-v8a",
@@ -1654,6 +1750,14 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.0.3",
+          "abi": "arm64-v8a",
+          "size": 25338,
+          "sha256": "3ca068b65e59f4411bfdab164bab5c36c1562d31e1ad3b17788a6d1a8bd84183",
+          "url": "./packages/adblock/1.0.3/arm64-v8a/adblock-arm64-v8a-v1.0.3.koreplugin",
+          "publishedAt": "2026-12-27T12:48:31Z"
+        },
+        {
           "version": "1.0.2",
           "abi": "arm64-v8a",
           "size": 25339,
@@ -1699,32 +1803,6 @@
           "minHostApi": null,
           "maxHostApi": null,
           "guardSha256": "8b9e4c9f39469407ae6ef34e85edcff900ba394531d3bdcec0f69753dd3bc978"
-        }
-      ]
-    },
-    {
-      "id": "vpm",
-      "name": "VPM 模块",
-      "kind": "plugin",
-      "description": "VodPlus VPM 扩展模块运行环境（探针）",
-      "icon": "",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "abi": "arm64-v8a",
-          "size": 734412,
-          "sha256": "a081606df355111bfafa62c424d3ab2a1ffb91cdb0d2e13d31300129092b576b",
-          "url": "./packages/vpm/1.0.1/arm64-v8a/vpm-arm64-v8a-v1.0.1.koreplugin",
-          "publishedAt": "2026-12-27T11:29:20Z"
-        },
-        {
-          "version": "1.0.0",
-          "abi": "arm64-v8a",
-          "size": 85061,
-          "sha256": "6ad8ecec8ff96f778f1ebcd25d1614f7be8c4cc66e2b8682b25470dda82be9b1",
-          "url": "./packages/vpm/1.0.0/arm64-v8a/vpm-arm64-v8a-v1.0.0.koreplugin",
-          "publishedAt": "2026-12-27T07:12:35Z",
-          "notes": "VPM探针轮（开发密钥签名）"
         }
       ]
     }

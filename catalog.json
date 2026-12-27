@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-27T01:05:17Z",
+  "updatedAt": "2026-12-27T03:11:15Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.17",
+          "abi": "arm64-v8a",
+          "size": 15230896,
+          "sha256": "cba2566ebd892477bd910579e2a241a876cefb342ce4b43e6478a275df50ee8a",
+          "url": "./packages/host/1.1.17/arm64-v8a/YanPlay-mobile-universal-v1.1.17.apk",
+          "publishedAt": "2026-12-27T03:11:15Z",
+          "notes": "文件夹封面回退+返回恢复滚动"
+        },
         {
           "version": "1.1.16",
           "abi": "arm64-v8a",
@@ -184,6 +193,15 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.17",
+          "abi": "arm64-v8a",
+          "size": 5454841,
+          "sha256": "e9eeb6d1cab7af6b554ede2272c91536c89d8ad030fccb7ab84afecf457371d3",
+          "url": "./packages/ui/1.1.17/arm64-v8a/ui-arm64-v8a-v1.1.17.koreplugin",
+          "publishedAt": "2026-12-27T03:11:15Z",
+          "notes": "文件夹封面回退+返回恢复滚动"
+        },
         {
           "version": "1.1.16",
           "abi": "arm64-v8a",

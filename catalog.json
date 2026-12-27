@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-27T12:48:31Z",
+  "updatedAt": "2026-12-27T16:14:42Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.22",
+          "abi": "arm64-v8a",
+          "size": 15247280,
+          "sha256": "3ce4172976b1c5b2f5729cc5802ad08e403717c6a1db0b54a56b71cd1b96a568",
+          "url": "./packages/host/1.1.22/arm64-v8a/YanPlay-mobile-universal-v1.1.22.apk",
+          "publishedAt": "2026-12-27T16:14:42Z",
+          "notes": "去广告全套升级：异源短组+深度清洗PTS探针(默认关)+30%总阀+结果缓存"
+        },
         {
           "version": "1.1.21",
           "abi": "arm64-v8a",
@@ -1749,6 +1758,15 @@
       "description": "播放时清洗 m3u8 广告分片",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.5",
+          "abi": "arm64-v8a",
+          "size": 39897,
+          "sha256": "f70995ac1842c16763f81464a33116cdf72319eec8ebe22fcfcdd7d5ecc34059",
+          "url": "./packages/adblock/1.0.5/arm64-v8a/adblock-arm64-v8a-v1.0.5.koreplugin",
+          "publishedAt": "2026-12-27T16:14:42Z",
+          "notes": "去广告全套升级：异源短组+深度清洗PTS探针(默认关)+30%总阀+结果缓存"
+        },
         {
           "version": "1.0.3",
           "abi": "arm64-v8a",

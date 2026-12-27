@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-27T03:11:15Z",
+  "updatedAt": "2026-12-27T06:28:14Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.18",
+          "abi": "arm64-v8a",
+          "size": 15234992,
+          "sha256": "3226bd85f0799217cd84696813b4f7e07bd30f0bced8b300886108d80b16c19d",
+          "url": "./packages/host/1.1.18/arm64-v8a/YanPlay-mobile-universal-v1.1.18.apk",
+          "publishedAt": "2026-12-27T06:28:14Z",
+          "notes": "NanoHTTPD proxy status crash fix"
+        },
         {
           "version": "1.1.17",
           "abi": "arm64-v8a",
@@ -705,6 +714,15 @@
       "description": "Node.js 爬虫源运行时",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.1",
+          "abi": "arm64-v8a",
+          "size": 37244673,
+          "sha256": "fc12a78b4e85ec7b1cdd26608d65b15c23adec243f11242d0665afc32deedc0e",
+          "url": "./packages/node/1.1.1/arm64-v8a/node-arm64-v8a-v1.1.1.koreplugin",
+          "publishedAt": "2026-12-27T06:28:14Z",
+          "notes": "NanoHTTPD proxy status crash fix"
+        },
         {
           "version": "1.1.0",
           "abi": "armeabi-v7a",

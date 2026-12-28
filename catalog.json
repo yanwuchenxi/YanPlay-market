@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-27T16:14:42Z",
+  "updatedAt": "2026-12-28T16:36:12Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.23",
+          "abi": "all",
+          "size": 18590050,
+          "sha256": "2e7488ca26fb26d652b4250cea5b4936b7b41b956635a444ebf83aba9f8e2236",
+          "url": "./packages/host/1.1.23/all/YanPlay-mobile-universal-v1.1.23.apk",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
         {
           "version": "1.1.22",
           "abi": "arm64-v8a",
@@ -236,6 +245,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.8",
+          "abi": "armeabi-v7a",
+          "size": 5710761,
+          "sha256": "f0d9f6730ac5dfea1a7bf0d64eff834b9dbee910d259424f6b17488327e0d03e",
+          "url": "./packages/ui/1.1.8/armeabi-v7a/ui-armeabi-v7a-v1.1.8.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.21",
+          "abi": "arm64-v8a",
+          "size": 5711073,
+          "sha256": "911681b375f8b3199fb52ad71147fbe7d932fe24f2eae48d3ccdf95f0aa14962",
+          "url": "./packages/ui/1.1.21/arm64-v8a/ui-arm64-v8a-v1.1.21.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
         {
           "version": "1.1.20",
           "abi": "arm64-v8a",
@@ -543,6 +570,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "size": 15433,
+          "sha256": "57c4ce7807a4d529c79f14e91e9994f756315eed128093e50dd2267b6782621a",
+          "url": "./packages/java/1.1.2/armeabi-v7a/java-armeabi-v7a-v1.1.2.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 15432,
+          "sha256": "a4d4a31b83f7896cd6799baaa88c848b1d418787a3ad34afeffdf83f0c630576",
+          "url": "./packages/java/1.1.6/arm64-v8a/java-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.5",
           "abi": "arm64-v8a",
           "size": 15431,
@@ -654,6 +699,24 @@
       "description": "Python 爬虫源运行时（Chaquopy 3.10）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "armeabi-v7a",
+          "size": 13664675,
+          "sha256": "2778e41592d829b683ace86014c359993fa62b37698b6743623c4f0801e11abe",
+          "url": "./packages/python/1.1.5/armeabi-v7a/python-armeabi-v7a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.9",
+          "abi": "arm64-v8a",
+          "size": 14295177,
+          "sha256": "b98b8c53dfcbe7fe1c29172bf0a9fd8f22380029ad26aca5e0b323c03ba65a01",
+          "url": "./packages/python/1.1.9/arm64-v8a/python-arm64-v8a-v1.1.9.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
         {
           "version": "1.1.8",
           "abi": "arm64-v8a",
@@ -824,6 +887,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "size": 36271660,
+          "sha256": "9ec580da359324a14d363c28d4e258105b4de9dcd45a549e532e54173ed9430e",
+          "url": "./packages/node/1.1.1/armeabi-v7a/node-armeabi-v7a-v1.1.1.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 37244673,
+          "sha256": "69608f9a71cae1b7f093703247292a714aaab4fc5a80abc6613e1c83d6b0aa5a",
+          "url": "./packages/node/1.1.6/arm64-v8a/node-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.5",
           "abi": "arm64-v8a",
           "size": 37244674,
@@ -926,6 +1007,24 @@
       "description": "QuickJS 爬虫源运行时",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "size": 881735,
+          "sha256": "b6427e79d6ddf8d18fa35b638973c4f04b45597d3093e095cec5bc9289c88cee",
+          "url": "./packages/quickjs/1.1.2/armeabi-v7a/quickjs-armeabi-v7a-v1.1.2.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 930537,
+          "sha256": "282b5794b4f047d8b550d17cdf43eb68e7eb0a1793fe124046b2c4720bee7f96",
+          "url": "./packages/quickjs/1.1.6/arm64-v8a/quickjs-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
         {
           "version": "1.1.5",
           "abi": "arm64-v8a",
@@ -1039,6 +1138,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "size": 13462990,
+          "sha256": "48d663ee271a9a8004c8c4276f96886f27f6d7ecd2908642631ebde236b6f6a6",
+          "url": "./packages/media3/1.1.1/armeabi-v7a/media3-armeabi-v7a-v1.1.1.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 14088823,
+          "sha256": "0a41007feb769eb82163f2040b1e9185692f2110bcd8b550bc972ef796c35260",
+          "url": "./packages/media3/1.1.5/arm64-v8a/media3-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.3",
           "abi": "arm64-v8a",
           "size": 14088777,
@@ -1133,6 +1250,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.1",
+          "abi": "armeabi-v7a",
+          "size": 5841923,
+          "sha256": "bf61d42a2bb4c697d1db6557dc7e6be8e3ac36b47fbef9640fb80e6267dabd3b",
+          "url": "./packages/ijk/1.1.1/armeabi-v7a/ijk-armeabi-v7a-v1.1.1.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.5",
+          "abi": "arm64-v8a",
+          "size": 6250439,
+          "sha256": "bacf93b56976cddbd6e38d1e5107c4351223a1203ca60c21b84577353ac1cdd3",
+          "url": "./packages/ijk/1.1.5/arm64-v8a/ijk-arm64-v8a-v1.1.5.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.3",
           "abi": "arm64-v8a",
           "size": 6252303,
@@ -1226,6 +1361,24 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.6",
+          "abi": "armeabi-v7a",
+          "size": 12491479,
+          "sha256": "e2afa56f189888d776ba1a42ae3cf8cf52911a2274d6c8ccb59fa17a5dcfe38f",
+          "url": "./packages/mpv/1.0.6/armeabi-v7a/mpv-armeabi-v7a-v1.0.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.0.11",
+          "abi": "arm64-v8a",
+          "size": 12950966,
+          "sha256": "a8cbf4e2b714f7bf3f9a3e4d3dfd47dc0ce1ca6242e412e49f87e742754836fe",
+          "url": "./packages/mpv/1.0.11/arm64-v8a/mpv-arm64-v8a-v1.0.11.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
         {
           "version": "1.0.10",
           "abi": "arm64-v8a",
@@ -1393,6 +1546,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.3",
+          "abi": "armeabi-v7a",
+          "size": 525953,
+          "sha256": "88fb6c135b7c9995e9b52f33d6b2354ab1d9fa5d838c294c1820fa47c640c697",
+          "url": "./packages/zhuiju/1.1.3/armeabi-v7a/zhuiju-armeabi-v7a-v1.1.3.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.7",
+          "abi": "arm64-v8a",
+          "size": 525950,
+          "sha256": "bcf501f4f03515747a90386de2225a1eb1a7f2c532870ae5222f37e8b68d6c4f",
+          "url": "./packages/zhuiju/1.1.7/arm64-v8a/zhuiju-arm64-v8a-v1.1.7.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.6",
           "abi": "arm64-v8a",
           "size": 525699,
@@ -1535,6 +1706,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "size": 65874,
+          "sha256": "71428eb15a2b2a0770e4877a6b84855c169d288e2bcbea40bd16b1f473e045d1",
+          "url": "./packages/demo/1.1.2/armeabi-v7a/demo-armeabi-v7a-v1.1.2.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 65874,
+          "sha256": "03cae905f13b94bd054c13d69c7529a07c2399692bc5dfbde164b2a7c132f208",
+          "url": "./packages/demo/1.1.6/arm64-v8a/demo-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.5",
           "abi": "arm64-v8a",
           "size": 65877,
@@ -1647,6 +1836,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "size": 227086,
+          "sha256": "5f50febe0329e808d270ed00981c46f297487705e6d654ff6a81d1406998fdce",
+          "url": "./packages/nodeprojects/1.1.2/armeabi-v7a/nodeprojects-armeabi-v7a-v1.1.2.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 227085,
+          "sha256": "30afd7bcb9b527635bf4c57fa775046fcdf7e3bbb511ca18de462fce006a4ec8",
+          "url": "./packages/nodeprojects/1.1.6/arm64-v8a/nodeprojects-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
           "version": "1.1.5",
           "abi": "arm64-v8a",
           "size": 227085,
@@ -1758,6 +1965,24 @@
       "description": "播放时清洗 m3u8 广告分片",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.1",
+          "abi": "armeabi-v7a",
+          "size": 39899,
+          "sha256": "5415d7229c13780f7ebb7c98f1eed6bb055396c7075ffab8be89cf2b4fd6b2cb",
+          "url": "./packages/adblock/1.0.1/armeabi-v7a/adblock-armeabi-v7a-v1.0.1.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
+        {
+          "version": "1.0.6",
+          "abi": "arm64-v8a",
+          "size": 39898,
+          "sha256": "ea9b281f2c8dc4de0d2c199f53044bdc186451690d4acf5664f2479dc7f1e04d",
+          "url": "./packages/adblock/1.0.6/arm64-v8a/adblock-arm64-v8a-v1.0.6.koreplugin",
+          "publishedAt": "2026-12-28T16:36:12Z",
+          "notes": "VPM+自动换源+跨站续播"
+        },
         {
           "version": "1.0.5",
           "abi": "arm64-v8a",

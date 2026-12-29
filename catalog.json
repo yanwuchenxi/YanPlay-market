@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-28T16:36:12Z",
+  "updatedAt": "2026-12-29T00:21:12Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.25",
+          "abi": "all",
+          "size": 18590050,
+          "sha256": "052d051e42cbb3ee5565706fccca66e4d8e259255008e7722acc2b6c3aaee941",
+          "url": "./packages/host/1.1.25/all/YanPlay-mobile-universal-v1.1.25.apk",
+          "publishedAt": "2026-12-29T00:21:12Z",
+          "notes": "VPM/关于弹窗不透字，品牌修复"
+        },
         {
           "version": "1.1.23",
           "abi": "all",
@@ -245,6 +254,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.9",
+          "abi": "armeabi-v7a",
+          "size": 5710821,
+          "sha256": "3037a0e776fc57b9d44500b9b2dc0e81c965f63876bc76f93c65f4fc3ddbcd50",
+          "url": "./packages/ui/1.1.9/armeabi-v7a/ui-armeabi-v7a-v1.1.9.koreplugin",
+          "publishedAt": "2026-12-29T00:21:12Z",
+          "notes": "VPM/关于弹窗不透字，品牌修复"
+        },
+        {
+          "version": "1.1.22",
+          "abi": "arm64-v8a",
+          "size": 5711142,
+          "sha256": "175ddad75b25110d8a32beaa347fb2655b626f07eca26b73cebed6ac1b26a4e1",
+          "url": "./packages/ui/1.1.22/arm64-v8a/ui-arm64-v8a-v1.1.22.koreplugin",
+          "publishedAt": "2026-12-29T00:21:12Z",
+          "notes": "VPM/关于弹窗不透字，品牌修复"
+        },
         {
           "version": "1.1.8",
           "abi": "armeabi-v7a",

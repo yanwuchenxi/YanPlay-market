@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-29T13:43:57Z",
+  "updatedAt": "2026-12-30T04:48:40Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.26",
+          "abi": "all",
+          "size": 18590050,
+          "sha256": "600078cdbfc01cb6aba03a8cae51f488814e0e0b349c88983494c24ed0c272e9",
+          "url": "./packages/host/1.1.26/all/YanPlay-mobile-universal-v1.1.26.apk",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
         {
           "version": "1.1.25",
           "abi": "all",
@@ -254,6 +263,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.11",
+          "abi": "armeabi-v7a",
+          "size": 5803901,
+          "sha256": "14a19d8d3a9cd77d23e78628aec42f67a776dea977a0c7f003c8a9a955d2495d",
+          "url": "./packages/ui/1.1.11/armeabi-v7a/ui-armeabi-v7a-v1.1.11.koreplugin",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
+        {
+          "version": "1.1.25",
+          "abi": "arm64-v8a",
+          "size": 5804216,
+          "sha256": "592f6fb09d2bc94b6e48e7413137cd28bde4bb0b90f913497f15ebaec428cb08",
+          "url": "./packages/ui/1.1.25/arm64-v8a/ui-arm64-v8a-v1.1.25.koreplugin",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
         {
           "version": "1.1.10",
           "abi": "armeabi-v7a",
@@ -1183,6 +1210,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.2",
+          "abi": "armeabi-v7a",
+          "size": 13466330,
+          "sha256": "81a96da7544bb82cad3753330967a1a58a2da0294812a176b68cdd237a509165",
+          "url": "./packages/media3/1.1.2/armeabi-v7a/media3-armeabi-v7a-v1.1.2.koreplugin",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
+        {
+          "version": "1.1.6",
+          "abi": "arm64-v8a",
+          "size": 14092160,
+          "sha256": "8ebe3c6684c54e03196b81fe95cf2dbf53cdaa8b30726b4315489cbc195da1de",
+          "url": "./packages/media3/1.1.6/arm64-v8a/media3-arm64-v8a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
+        {
           "version": "1.1.1",
           "abi": "armeabi-v7a",
           "size": 13462990,
@@ -1406,6 +1451,24 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.7",
+          "abi": "armeabi-v7a",
+          "size": 12492694,
+          "sha256": "8ccd0bbc5344e6dcb2c48bea9efa8fb0f1def729c4c300eee3db846e1f1f6de3",
+          "url": "./packages/mpv/1.0.7/armeabi-v7a/mpv-armeabi-v7a-v1.0.7.koreplugin",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
+        {
+          "version": "1.0.12",
+          "abi": "arm64-v8a",
+          "size": 12952188,
+          "sha256": "741c7adbfa2429ede709699b4909d1fffaf7d6ade94d3239e013e179bbb19290",
+          "url": "./packages/mpv/1.0.12/arm64-v8a/mpv-arm64-v8a-v1.0.12.koreplugin",
+          "publishedAt": "2026-12-30T04:48:40Z",
+          "notes": "画质音效增强：SGSR/ArtCNN超分、CAS锐化、色度增强、强去色带、夜间/响度/对白/EQ"
+        },
         {
           "version": "1.0.6",
           "abi": "armeabi-v7a",

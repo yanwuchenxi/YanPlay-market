@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-30T07:44:02Z",
+  "updatedAt": "2026-12-30T09:27:56Z",
   "mirrors": [],
   "entries": [
     {
@@ -263,6 +263,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.13",
+          "abi": "armeabi-v7a",
+          "size": 5804390,
+          "sha256": "651d63c8f67d6f3c768fdff2450ded0d29b08ae55c53abcad1c85c24405f36ca",
+          "url": "./packages/ui/1.1.13/armeabi-v7a/ui-armeabi-v7a-v1.1.13.koreplugin",
+          "publishedAt": "2026-12-30T09:27:56Z",
+          "notes": "自编译 libmpv 完整 lavfi + Vulkan/libplacebo"
+        },
+        {
+          "version": "1.1.27",
+          "abi": "arm64-v8a",
+          "size": 5804704,
+          "sha256": "fe36f21750506d5b73e72efe2628c6ecb743666850f2a7ad9a58589a906fabec",
+          "url": "./packages/ui/1.1.27/arm64-v8a/ui-arm64-v8a-v1.1.27.koreplugin",
+          "publishedAt": "2026-12-30T09:27:56Z",
+          "notes": "自编译 libmpv 完整 lavfi + Vulkan/libplacebo"
+        },
         {
           "version": "1.1.12",
           "abi": "armeabi-v7a",
@@ -1469,6 +1487,24 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.9",
+          "abi": "armeabi-v7a",
+          "size": 15288773,
+          "sha256": "484ba94389fd18c6d25135aba1987cb33427a90b78d6df3b4c079af1272c65ae",
+          "url": "./packages/mpv/1.0.9/armeabi-v7a/mpv-armeabi-v7a-v1.0.9.koreplugin",
+          "publishedAt": "2026-12-30T09:27:56Z",
+          "notes": "自编译 libmpv 完整 lavfi + Vulkan/libplacebo"
+        },
+        {
+          "version": "1.0.15",
+          "abi": "arm64-v8a",
+          "size": 16056200,
+          "sha256": "129cf21d480a16377a996655d72df03087ba811b9ffe9fe7413d9f026baf61ef",
+          "url": "./packages/mpv/1.0.15/arm64-v8a/mpv-arm64-v8a-v1.0.15.koreplugin",
+          "publishedAt": "2026-12-30T09:27:56Z",
+          "notes": "自编译 libmpv 完整 lavfi + Vulkan/libplacebo"
+        },
         {
           "version": "1.0.8",
           "abi": "armeabi-v7a",

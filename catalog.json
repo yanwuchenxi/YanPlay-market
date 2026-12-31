@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-30T09:27:56Z",
+  "updatedAt": "2026-12-31T05:26:43Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.27",
+          "abi": "all",
+          "size": 18594146,
+          "sha256": "af212c1c53a7aedb8d5d218294bad9d9c35cfd58de5be282b51c2336fa4e2623",
+          "url": "./packages/host/1.1.27/all/YanPlay-mobile-universal-v1.1.27.apk",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
         {
           "version": "1.1.26",
           "abi": "all",
@@ -263,6 +272,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.16",
+          "abi": "armeabi-v7a",
+          "size": 5806733,
+          "sha256": "01ccd5add0bc8082473d9d7274efe54d2d4a7fb407ec4a7e7cc597fd0158930a",
+          "url": "./packages/ui/1.1.16/armeabi-v7a/ui-armeabi-v7a-v1.1.16.koreplugin",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
+        {
+          "version": "1.1.29",
+          "abi": "arm64-v8a",
+          "size": 5807054,
+          "sha256": "540d88eff091014afd23a095d3784ebef9ed830796aaec832b8144f7081e2029",
+          "url": "./packages/ui/1.1.29/arm64-v8a/ui-arm64-v8a-v1.1.29.koreplugin",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
         {
           "version": "1.1.13",
           "abi": "armeabi-v7a",
@@ -807,6 +834,24 @@
       "description": "Python 爬虫源运行时（Chaquopy 3.10）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.6",
+          "abi": "armeabi-v7a",
+          "size": 13665043,
+          "sha256": "cd6678e329360e40c1b7578da2715667d79caf0218a4a58c67a70bc4d5cb9d03",
+          "url": "./packages/python/1.1.6/armeabi-v7a/python-armeabi-v7a-v1.1.6.koreplugin",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
+        {
+          "version": "1.1.10",
+          "abi": "arm64-v8a",
+          "size": 14295551,
+          "sha256": "58251a810eacccbeaab72c64f205acd5708c8fe32560581315476cf6b6872627",
+          "url": "./packages/python/1.1.10/arm64-v8a/python-arm64-v8a-v1.1.10.koreplugin",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
         {
           "version": "1.1.5",
           "abi": "armeabi-v7a",
@@ -1487,6 +1532,24 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.11",
+          "abi": "armeabi-v7a",
+          "size": 15288859,
+          "sha256": "43d1c685ed0f16e22eea013730866938afca630891283c539cbcbd8cacdcdf28",
+          "url": "./packages/mpv/1.0.11/armeabi-v7a/mpv-armeabi-v7a-v1.0.11.koreplugin",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
+        {
+          "version": "1.0.17",
+          "abi": "arm64-v8a",
+          "size": 16056509,
+          "sha256": "589d787cf2d1dd9938e0107e46709accd6c7d5dbb6b920a14d15f949469d69e5",
+          "url": "./packages/mpv/1.0.17/arm64-v8a/mpv-arm64-v8a-v1.0.17.koreplugin",
+          "publishedAt": "2026-12-31T05:26:43Z",
+          "notes": "mpv Vulkan修复+分类优先级优化"
+        },
         {
           "version": "1.0.9",
           "abi": "armeabi-v7a",

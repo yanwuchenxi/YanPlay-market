@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-31T05:26:43Z",
+  "updatedAt": "2026-12-31T11:51:32Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.28",
+          "abi": "all",
+          "size": 18606434,
+          "sha256": "499b5156ba5a6061f1f58d43a90179ead83153a0582e7ddaef568d9158c0880c",
+          "url": "./packages/host/1.1.28/all/YanPlay-mobile-universal-v1.1.28.apk",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
         {
           "version": "1.1.27",
           "abi": "all",
@@ -272,6 +281,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.17",
+          "abi": "armeabi-v7a",
+          "size": 5811178,
+          "sha256": "20f256f57a49c11a89431b30aea5cb74c883a03916130400c3f5f6fb70b10886",
+          "url": "./packages/ui/1.1.17/armeabi-v7a/ui-armeabi-v7a-v1.1.17.koreplugin",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
+        {
+          "version": "1.1.30",
+          "abi": "arm64-v8a",
+          "size": 5811493,
+          "sha256": "d4d932a1ca5d447cca4a09c812f9c9bfe19c316d0aa7282d86fc652e9ddff736",
+          "url": "./packages/ui/1.1.30/arm64-v8a/ui-arm64-v8a-v1.1.30.koreplugin",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
         {
           "version": "1.1.16",
           "abi": "armeabi-v7a",
@@ -1291,6 +1318,24 @@
       "icon": "",
       "versions": [
         {
+          "version": "1.1.3",
+          "abi": "armeabi-v7a",
+          "size": 13466511,
+          "sha256": "336890b1e6e3109db4a6ad8b34706bfbd23a618752b549743fc92380c1eed324",
+          "url": "./packages/media3/1.1.3/armeabi-v7a/media3-armeabi-v7a-v1.1.3.koreplugin",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
+        {
+          "version": "1.1.7",
+          "abi": "arm64-v8a",
+          "size": 14092340,
+          "sha256": "f739cd1efe228e8f5379c671553b60954a19cfaedde0b7f709a3de67d592e8d7",
+          "url": "./packages/media3/1.1.7/arm64-v8a/media3-arm64-v8a-v1.1.7.koreplugin",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
+        {
           "version": "1.1.2",
           "abi": "armeabi-v7a",
           "size": 13466330,
@@ -1532,6 +1577,24 @@
       "description": "mpv 播放内核（libmpv，硬解）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.0.12",
+          "abi": "armeabi-v7a",
+          "size": 15291318,
+          "sha256": "89b5716049a87d33b8640aed68e7e7e623fee571946d8fef941b15411f1f218c",
+          "url": "./packages/mpv/1.0.12/armeabi-v7a/mpv-armeabi-v7a-v1.0.12.koreplugin",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
+        {
+          "version": "1.0.18",
+          "abi": "arm64-v8a",
+          "size": 16058964,
+          "sha256": "ba4c8bb99bc8f85d5066922398e7a3a8864fab77457e39b7fd901e784a5646a8",
+          "url": "./packages/mpv/1.0.18/arm64-v8a/mpv-arm64-v8a-v1.0.18.koreplugin",
+          "publishedAt": "2026-12-31T11:51:32Z",
+          "notes": "MPV GPU context失败自动回退OpenGL；按站分道/缓存落盘/臻彩/音效"
+        },
         {
           "version": "1.0.11",
           "abi": "armeabi-v7a",

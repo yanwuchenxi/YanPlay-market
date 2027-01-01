@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "YanPlay 官方市场（开发验证）",
   "description": "YanPlay 首发验证市场，开发密钥签名；托管方式拍板后替换为正式地址",
-  "updatedAt": "2026-12-31T11:51:32Z",
+  "updatedAt": "2027-01-01T11:30:05Z",
   "mirrors": [],
   "entries": [
     {
@@ -12,6 +12,15 @@
       "description": "YanPlay 手机端本体（开发密钥验证包）",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.29",
+          "abi": "all",
+          "size": 18614626,
+          "sha256": "53f617861c07300e749e43e4c341c5cc8a0a9d284dcea5f1015aff670446b653",
+          "url": "./packages/host/1.1.29/all/YanPlay-mobile-universal-v1.1.29.apk",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
         {
           "version": "1.1.28",
           "abi": "all",
@@ -281,6 +290,24 @@
       "description": "YanPlay 主界面",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.18",
+          "abi": "armeabi-v7a",
+          "size": 5841829,
+          "sha256": "81596e3becc9d21b7d4d4328e2957338ad6b3b583891ea74f6a0d059572b1f40",
+          "url": "./packages/ui/1.1.18/armeabi-v7a/ui-armeabi-v7a-v1.1.18.koreplugin",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
+        {
+          "version": "1.1.31",
+          "abi": "arm64-v8a",
+          "size": 5842155,
+          "sha256": "05f5adc6f131436eff13031a8a6d24ffc371f645e302d5eec434c933ca9e9e6d",
+          "url": "./packages/ui/1.1.31/arm64-v8a/ui-arm64-v8a-v1.1.31.koreplugin",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
         {
           "version": "1.1.17",
           "abi": "armeabi-v7a",
@@ -731,6 +758,24 @@
       "description": "Java 爬虫源运行时",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.3",
+          "abi": "armeabi-v7a",
+          "size": 15421,
+          "sha256": "9656cea7acd535477fd80eb1c1b38c6aebeecc37691851b7981ba4b2f054f416",
+          "url": "./packages/java/1.1.3/armeabi-v7a/java-armeabi-v7a-v1.1.3.koreplugin",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
+        {
+          "version": "1.1.7",
+          "abi": "arm64-v8a",
+          "size": 15418,
+          "sha256": "6ca4cd9626676d42bfdd6b8599fcf2eee0c586419e47a0715aa6de5bc8b27ece",
+          "url": "./packages/java/1.1.7/arm64-v8a/java-arm64-v8a-v1.1.7.koreplugin",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
         {
           "version": "1.1.2",
           "abi": "armeabi-v7a",
@@ -1317,6 +1362,24 @@
       "description": "ExoPlayer/Media3 播放内核",
       "icon": "",
       "versions": [
+        {
+          "version": "1.1.5",
+          "abi": "armeabi-v7a",
+          "size": 13467665,
+          "sha256": "48dde4850c035e4bc04c760161f50f50d072e865a9b8f3f5b03b18fb50ebd2df",
+          "url": "./packages/media3/1.1.5/armeabi-v7a/media3-armeabi-v7a-v1.1.5.koreplugin",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
+        {
+          "version": "1.1.8",
+          "abi": "arm64-v8a",
+          "size": 14093501,
+          "sha256": "2931ce061b618219c835f6f5bcbe4548c5968f38de3abf530a2da74896d75ad4",
+          "url": "./packages/media3/1.1.8/arm64-v8a/media3-arm64-v8a-v1.1.8.koreplugin",
+          "publishedAt": "2027-01-01T11:30:05Z",
+          "notes": "上游小修：启动性能、T4修复、删站源备份、字幕导入"
+        },
         {
           "version": "1.1.3",
           "abi": "armeabi-v7a",
